@@ -7,4 +7,4 @@ Blueprints are the heart of the cnf-builder system.  They look complex at first 
 something like ``{{#unless @last}},{{/unless}}{{/each}}`` so that you don't have any trailing commas.
 
 ## Important Blueprints
-Your repository will contain a lot of files but the most important are the [[Globals]] and the [[Environment]] blueprints.
+Your repository will contain a lot of files but the most important are the [[Globals]] and the [[Environments]] blueprints.
