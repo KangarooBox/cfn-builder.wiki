@@ -14,3 +14,6 @@ You are now ready to build your first CFN template.  cfn-builder comes with seve
 * ``cfn-watch`` - automatically build your templates whenever they change
 * ``cfn-update`` - update the AMIs to the current list according to AWS
 * ``cfn-sync`` - update the S3 artifacts bucket with the latest templates and user-data
+
+## Next Steps
+Visit the [Blueprints Wiki page](https://github.com/KangarooBox/cfn-builder/wiki/Blueprints) to get more information on how to modify the example files and finally, to start creating your own blueprints.
