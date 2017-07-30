@@ -18,3 +18,10 @@ Each environment (Prod, QA, Test, Dev, account, etc.) needs it's own environment
   ]
 }
 ```
+## Usage
+### EnvName
+This is the name of the environment (Prod, Dev, QA, Account, etc.) and is used to determine how to process a stack blueprint.
+### EnvVersion
+Each blueprint can have different versions.  Since CloudFormation doesn't allow you to rename an existing stack, this attribute allows you to transition to new stacks if/when your needs change and you have to rebuild things.
+### Regions
+For every region in this array, cfn-builder will create a template.
