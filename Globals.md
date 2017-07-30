@@ -1,6 +1,6 @@
 The [globals.hbs](https://github.com/KangarooBox/cfn-builder-example/blob/master/blueprints/common/globals.hbs) file contains information that is account wide and not specific to any particular project or stack. This includes such things as the account number, any IP address ranges you might have, what regions you use, and S3 buckets to store artifacts.
 
-### Example File
+## Example File
 ```
 {
   "AccountId": "1234567890",
